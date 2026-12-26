@@ -13,3 +13,5 @@ python3 main.py
 ```
 
 Standard library only, deterministic, no network.
+
+Bounty: https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4
